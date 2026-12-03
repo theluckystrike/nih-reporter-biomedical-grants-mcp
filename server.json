@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/nih-reporter-biomedical-grants-mcp",
+  "title": "NIH RePORTER Biomedical Grants MCP",
+  "description": "Live NIH RePORTER v2 biomedical grants, project lookups, institutional awards, and PI funding.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/nih-reporter-biomedical-grants-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/nih-reporter-biomedical-grants-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nih-reporter-biomedical-grants-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
